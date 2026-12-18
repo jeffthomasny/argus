@@ -25,7 +25,7 @@ Open [Argus on this computer](http://127.0.0.1:8765). On Windows, use `py -3` in
 1. **Find the opportunity.** Leave **ARTEX** and **Use simulated results** selected. Click **Run demo**. Compare Build and Skip. The chart counts sample stories separately from the public evidence.
 2. **Challenge the decision.** Click **Preview ARTEX without its source report**. The news count stays at eight. The missing evidence blocks a campaign. Click **Restore ARTEX review**.
 3. **Inspect the evidence.** Check the source, intended buyer, reporting dates and comparable keyword results. Click **Review campaign**. Expand the budget, keyword selections, ad copy and exclusions.
-4. **Make the decision.** Select **Approve and save CSV** or **Decline campaign**. Approval saves exactly one paused campaign. Refresh **Saved export** to retrieve the same file and receipt. Decline leaves any previous approved file intact.
+4. **Make the decision.** Select **Approve and save CSV** to save one paused campaign to `output/approved/google-ads-editor.csv`. Open **Saved export** for the file and receipt. The next approval replaces the file. **Decline campaign** leaves it unchanged.
 5. **Try a different incident.** Go back to **Opportunities**, select **Okta support incident** and run again. Notice how the groups, keywords, messages and budget change.
 
 | Default selection | ARTEX | Okta support incident |
@@ -49,17 +49,3 @@ The [ARTEX example](docs/campaign.png) separates investigation from containment.
 | Check the account | Sample reports by default. The separate current review requires BigQuery, Keyword Planner and US Trends | Verify current account data, freshness and conversion tracking with authorized access |
 | Build the campaign | Source-backed rules select eligible groups, terms, templates and landing pages | Review claims, import the file into Ads Editor without posting, and confirm targeting and tracking |
 | Approve and save | Local SQLite history, a verified CSV, recovery checks and an upload preview | Add authenticated roles, shared storage and a separate launch decision |
-
-The [presentation](docs/Argus.pdf) records the walkthrough as presented. Since then, the local app has gained persistent approval records and stricter evidence checks. Slide 9's hosted architecture remains a proposal.
-
-**For a current incident**, an authorized operator can [supply a reviewed incident](docs/signals.md#separately-reviewed-current-incident) and [configure the account checks](docs/account.md). This path requires a separate startup command and a temporary local password. We tested the handoffs with simulated provider responses. The reviewed examples never use real account credentials to read performance. Continuous monitoring, hosted access and direct ad upload remain outside this build.
-
-## Where to look
-
-- [Evidence and incident decisions](docs/signals.md) covers the public sources, [buyer brief](fixtures/demo.json), [incident profiles](fixtures/incident_replays.json), coverage thresholds and command-line alternatives.
-- [Account reporting and demand checks](docs/account.md) explains the data requirements, sample metrics, limitations and optional preflight.
-- [Operation, testing and recovery](docs/operations.md) covers the one-file guarantee, review history and deployment prerequisites.
-
-Use **Analyze with Codex** only if you want a fresh assessment of saved material. That selection sends the brief and eligible story evidence to the signed-in Codex client. It does not discover new stories. The default path stays offline unless you follow a public link.
-
-The approved dashboard file is saved at `output/approved/google-ads-editor.csv`. The next approval replaces that file. Use **Control-C** in the terminal to stop the dashboard.
