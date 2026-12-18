@@ -1,0 +1,56 @@
+{
+  "source": "Google Ads and CRM examples",
+  "sample": true,
+  "sample_interest": ["artex detection", "artex threat detection", "artex identity investigation", "artex identity containment", "artex response automation"],
+  "topic_id": "artex",
+  "topic": "ARTEX",
+  "as_of": "2026-12-11T00:00:00Z",
+  "currency": "USD",
+  "conversion": "Qualified demo request",
+  "target_cpl": 100,
+  "attributed_revenue": 16200,
+  "other_costs": 6400,
+  "keywords": [
+    {
+      "keyword": "identity incident response",
+      "match": "Phrase",
+      "group": "Enterprise Search / Identity Response",
+      "query": "artex incident response",
+      "attributed_revenue": 9600,
+      "other_costs": 3900,
+      "weekly_financials": [[1900, 750], [2100, 900], [2600, 1050], [3000, 1200]],
+      "weekly": [
+        [1300, 64, 5, 440], [1380, 70, 6, 490], [1460, 80, 6, 558], [1510, 86, 7, 588],
+        [1600, 91, 8, 630], [1710, 102, 9, 710], [1840, 111, 11, 770], [2050, 128, 14, 880]
+      ]
+    },
+    {
+      "keyword": "SOC incident triage",
+      "match": "Exact",
+      "group": "Enterprise Search / SOC Triage",
+      "query": "soc incident triage",
+      "attributed_revenue": 5200,
+      "other_costs": 1800,
+      "weekly_financials": [[1000, 350], [1100, 400], [1400, 450], [1700, 600]],
+      "weekly": [
+        [740, 39, 4, 290], [765, 41, 4, 310], [810, 44, 4, 321], [825, 45, 5, 336],
+        [840, 45, 5, 345], [900, 52, 5, 378], [930, 54, 6, 393], [990, 61, 7, 440]
+      ]
+    },
+    {
+      "keyword": "compromised accounts response",
+      "match": "Phrase",
+      "group": "Enterprise Search / Identity Response",
+      "query": "incident response for compromised accounts",
+      "attributed_revenue": 1400,
+      "other_costs": 700,
+      "weekly_financials": [[200, 120], [250, 160], [400, 190], [550, 230]],
+      "weekly": [
+        [580, 27, 1, 237], [630, 31, 2, 267], [645, 34, 2, 293], [660, 34, 2, 294],
+        [680, 36, 2, 305], [725, 39, 2, 330], [730, 42, 3, 356], [780, 45, 3, 382]
+      ]
+    }
+  ],
+  "unmatched_terms": ["ARTEX detection"],
+  "recommendation": "Review the existing Identity Response ad group first. It already reaches related searches and its cost per qualified lead is below the sample target. Reuse the observed ARTEX search and review new terms separately."
+}

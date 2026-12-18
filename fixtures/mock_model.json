@@ -1,0 +1,35 @@
+{
+  "fit": {
+    "artex": {
+      "decision": "fit",
+      "evidence_ids": [
+        "crowdstrike-2026-12-10"
+      ],
+      "supporting_quote": "targeted enterprise identity systems"
+    },
+    "okta": {
+      "decision": "fit",
+      "evidence_ids": [
+        "okta-support-2023-11-03"
+      ],
+      "supporting_quote": "unauthorized access to its support case system"
+    },
+    "parcel": {
+      "decision": "decline",
+      "evidence_ids": [
+        "synthetic-parcel-report"
+      ],
+      "supporting_quote": "fake delivery notices requesting personal payment details"
+    }
+  },
+  "draft": {
+    "artex": {
+      "headline": "Investigate Identity Alerts",
+      "description": "See how Artemis connects identity alerts and evidence in one case. Book a demo."
+    },
+    "okta": {
+      "headline": "Review Session Activity",
+      "description": "See how security teams review account activity with Artemis. Request a demo."
+    }
+  }
+}

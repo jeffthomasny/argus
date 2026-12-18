@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-11T00:00:00Z",
+  "advertiser": {
+    "name": "Artemis Security",
+    "product": "Investigates alerts across identity and other security tools, gathers evidence in cases and prepares response actions for review.",
+    "buyer": "Director of Security Operations or SOC Manager at an enterprise with an existing SIEM and a lean internal SecOps team. Owns investigation quality and escalation, including handoffs from an MDR provider where used.",
+    "offer": "Book an Artemis security operations platform demo.",
+    "conversion_goal": "Qualified demo requests from enterprise security teams."
+  },
+  "previous_daily_counts": [2, 2, 1, 2, 3, 2, 2],
+  "cases": [
+    {
+      "id": "artex",
+      "title": "ARTEX-linked activity targeting enterprise identity",
+      "coverage_items": [
+        ["a01", "2026-12-10T02:00:00Z"],
+        ["a02", "2026-12-10T04:00:00Z"],
+        ["a03", "2026-12-10T06:00:00Z"],
+        ["a04", "2026-12-10T08:00:00Z"],
+        ["a05", "2026-12-10T12:00:00Z"],
+        ["a06", "2026-12-10T14:00:00Z"],
+        ["a07", "2026-12-10T18:00:00Z"],
+        ["a08", "2026-12-10T22:00:00Z"],
+        ["a08", "2026-12-10T22:30:00Z"],
+        ["a09", "2026-12-11T01:00:00Z"]
+      ],
+      "evidence": [
+        {
+          "id": "crowdstrike-2026-12-10",
+          "published_date": "2026-12-10",
+          "available_at": "2026-12-11T00:00:00Z",
+          "provenance": "Public threat report",
+          "link_label": "CrowdStrike ARTEX report",
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+          "summary": "CrowdStrike reported that an ongoing campaign using ARTEX targeted enterprise identity systems, including a telecommunications provider's identity infrastructure. Reporting describes targeting of credentials and tokens. It does not establish exposure at any prospective customer."
+        }
+      ]
+    },
+    {
+      "id": "parcel",
+      "title": "Viral fake parcel-delivery texts",
+      "coverage_items": [
+        ["p01", "2026-12-10T02:00:00Z"],
+        ["p02", "2026-12-10T04:00:00Z"],
+        ["p03", "2026-12-10T06:00:00Z"],
+        ["p04", "2026-12-10T08:00:00Z"],
+        ["p05", "2026-12-10T12:00:00Z"],
+        ["p06", "2026-12-10T14:00:00Z"],
+        ["p07", "2026-12-10T18:00:00Z"],
+        ["p08", "2026-12-10T22:00:00Z"]
+      ],
+      "evidence": [
+        {
+          "id": "synthetic-parcel-report",
+          "available_at": "2026-12-10T12:00:00Z",
+          "provenance": "Synthetic scenario",
+          "summary": "Consumers report fake delivery notices requesting personal payment details. The scenario concerns personal purchases and payments and contains no evidence of employee account recovery, enterprise identity infrastructure, or a SOC escalation."
+        }
+      ]
+    }
+  ]
+}

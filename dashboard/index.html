@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24202d">
+  <title>Argus | Opportunities</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/search-evidence.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="topline">
+    <a class="brand" href="#queue" aria-label="Argus home"><span class="brand-mark" aria-hidden="true"></span>Argus</a>
+    <nav aria-label="Workspace">
+      <ul class="workspace-nav">
+        <li><a href="#queue" data-view-link="queue" aria-current="page">Opportunities</a></li>
+        <li><a data-view-link="export" role="link" tabindex="0" aria-disabled="true" aria-description="Available after you approve and save a CSV." data-unavailable="Available after you approve and save a CSV.">Saved export</a></li>
+      </ul>
+    </nav>
+    <span class="advertiser-name">Demo</span>
+  </header>
+  <main id="main-content" data-view="queue" tabindex="-1">
+    <div class="workspace">
+      <div id="queue-intro" class="intro">
+        <div><h1 tabindex="-1" id="queue-title">Opportunities</h1><p>Find stories that fit your audience and review the evidence before building a Google Search campaign.</p></div>
+        <div class="controls">
+          <div class="field"><label for="scenario">Demo incident</label>
+          <select id="scenario"><option value="artex">ARTEX</option><option value="okta">Okta support incident</option></select></div>
+          <div class="field"><label for="mode">Analysis mode</label>
+          <select id="mode"><option value="mock" selected>Use simulated results</option><option value="live">Analyze with Codex</option></select></div>
+          <button id="run" class="primary">Run demo</button>
+        </div>
+      </div>
+      <nav id="review-path" class="review-path" aria-label="Breadcrumb" hidden><ol id="review-path-items"></ol></nav>
+      <p id="model-notice" class="notice" hidden>Codex will receive the sample advertiser brief and saved report summaries. This requires a signed-in Codex CLI. The news and account data do not refresh.</p>
+      <p id="saved-warning" class="notice" role="alert" hidden>Argus cannot verify the saved CSV. It will stay hidden and unchanged. Choose a fresh output folder before approving another campaign.</p>
+      <div class="run-status">
+        <p id="status" class="status" role="status">Choose an incident and select Run demo. The default review uses saved reports, simulated news counts and sample account data.</p>
+        <div class="status-actions">
+          <button id="offline" hidden>Run with simulated results</button>
+          <button id="return-review" hidden>Restore ARTEX review</button>
+        </div>
+      </div>
+      <section id="queue" aria-labelledby="queue-title">
+        <div class="queue-tools">
+          <p id="queue-context">Demo with saved reports</p>
+          <div class="review-actions">
+            <button id="preview" hidden>Preview ARTEX without its source report</button>
+          </div>
+        </div>
+        <div id="opportunities"><p>Loading opportunities…</p></div>
+      </section>
+      <section id="export" hidden class="export" aria-labelledby="export-title">
+        <div><h1 id="export-title" tabindex="-1">Saved export</h1><p id="export-meta"></p><p id="export-context"></p><details><summary>Approval receipt</summary><div id="receipt"></div></details></div>
+        <div class="review-actions">
+          <a id="export-link" class="button-link primary" download>Download approved CSV</a>
+          <button type="button" data-upload-preview>Preview Google Ads upload</button>
+        </div>
+      </section>
+      <section id="results" hidden aria-labelledby="results-title">
+        <div class="section-head">
+          <div><h1 id="results-title" tabindex="-1"></h1><p id="cutoff"></p></div>
+          <span id="opportunity-decision" class="tag"></span>
+        </div>
+        <div class="evidence-overview">
+          <section id="case-decision" class="buyer opportunity-decision" aria-labelledby="case-decision-title">
+            <h2 id="case-decision-title"></h2>
+            <div id="case-evidence"></div>
+          </section>
+          <section class="comparison" aria-labelledby="comparison-title">
+            <div class="comparison-head"><h2 id="comparison-title">News coverage</h2><p id="threshold"></p></div>
+            <div id="coverage" class="coverage"></div>
+          </section>
+          <section id="audience" hidden class="buyer" aria-labelledby="audience-title">
+            <h2 id="audience-title">Recommended audience</h2>
+            <div id="buyer"></div>
+            <details class="audience-terms">
+              <summary>Security terms used in this review</summary>
+              <dl class="plain-definitions">
+                <div><dt>SOC</dt><dd>Security operations center. The team that monitors alerts and investigates incidents.</dd></div>
+                <div><dt>MDR</dt><dd>Managed detection and response. An outside service that monitors threats and helps respond.</dd></div>
+                <div><dt>SIEM</dt><dd>Security information and event management. Software that brings security logs and alerts together.</dd></div>
+              </dl>
+            </details>
+          </section>
+        </div>
+        <section class="comparison" aria-labelledby="article-terms-title">
+          <div class="comparison-head"><h2 id="article-terms-title">Language found in the reporting</h2></div>
+          <div id="article-terms-content"></div>
+        </section>
+        <section id="evidence-destination" class="campaign-profile" aria-labelledby="evidence-destination-heading" hidden>
+          <h2 id="evidence-destination-heading">Recommended landing pages</h2>
+          <div id="evidence-destination-content"></div>
+        </section>
+        <div id="paid-search">
+          <section class="comparison search-evidence" aria-labelledby="search-evidence-title">
+            <div class="comparison-head">
+              <h2 id="search-evidence-title">Paid-search evidence</h2>
+            </div>
+            <div id="article-keyword-pull"></div>
+            <div id="search-evidence-provenance" class="search-provenance" hidden>
+              <p id="search-evidence-source" class="search-source"></p>
+              <p id="search-evidence-scope"></p>
+            </div>
+            <div id="search-evidence-content"></div>
+          </section>
+          <div id="keyword-mining"></div>
+        </div>
+        <div id="next-review" class="approval" hidden>
+          <div><h2>Review the campaign</h2><p>Check the keywords, ads, and landing page for each ad group.</p></div>
+          <div><a id="continue-review" class="button-link primary" href="#draft">Review campaign</a>
+            <p id="review-error" role="alert" hidden></p></div>
+        </div>
+      </section>
+      <section id="draft" hidden aria-labelledby="draft-title">
+        <div class="section-head">
+          <div><h1 id="draft-title" tabindex="-1">Campaign review</h1><p id="draft-opportunity"></p></div>
+          <span id="draft-status" class="tag hold">Ready for approval</span>
+        </div>
+        <section class="campaign-profile" aria-labelledby="campaign-heading">
+          <h2 id="campaign-heading">Why test this campaign?</h2>
+          <p id="campaign-case"></p>
+          <p id="demand-status" class="draft-guide"></p>
+          <details id="campaign-config">
+            <summary>Campaign settings and budget</summary>
+            <dl id="campaign-settings" class="campaign-settings"></dl>
+            <div class="budget-row">
+              <label for="daily-budget" id="budget-label">Average daily budget</label>
+              <input type="number" id="daily-budget" min="0.01" max="1000000" step="0.01" required>
+              <output id="planned-spend" for="daily-budget"></output>
+            </div>
+            <p class="draft-guide" id="budget-reason"></p>
+            <p class="draft-guide">If launched, review spend and search terms every six hours. Reassess at 24, 48 and 72 hours. Confirm the account time zone, conversion goal and spend limit before activation.</p>
+          </details>
+        </section>
+        <section class="draft-groups" aria-labelledby="groups-heading">
+          <h2 id="groups-heading">Ad groups</h2>
+          <p class="draft-guide">Include starts selected. Choose Test terms individually. Reuse and Watch stay out of the file. Clear every keyword to omit an ad group and its ads.</p>
+          <details class="draft-terms">
+            <summary>How keywords and search ads work</summary>
+            <dl class="plain-definitions">
+              <div><dt>Exact match</dt><dd>Allows searches with the same meaning or intent as the keyword.</dd></div>
+              <div><dt>Phrase match</dt><dd>Allows searches that include the keyword’s meaning, including more specific searches.</dd></div>
+              <div><dt>Responsive search ad</dt><dd>Google Ads can show different combinations of the headline and description options you review here.</dd></div>
+            </dl>
+          </details>
+          <dl id="campaign-totals" class="campaign-totals" aria-label="Campaign totals"></dl>
+          <div id="groups" class="draft-group-list"></div>
+        </section>
+        <section id="negatives" class="campaign-profile" aria-labelledby="negatives-heading">
+          <h2 id="negatives-heading">Campaign exclusions and assets</h2>
+          <div id="negative-keywords"></div>
+          <div id="supporting-assets"></div>
+        </section>
+        <section class="campaign-delivery" aria-labelledby="delivery-title">
+          <h2 id="delivery-title">Campaign delivery</h2>
+          <div class="export-summary" role="status">
+            <strong id="export-counts"></strong>
+            <p id="validation-message"></p>
+            <p class="draft-guide">Before posting, check Google Ads Editor for existing campaign names, targeting by physical presence, tracking, asset associations and policy approval. This file has only passed local checks.</p>
+          </div>
+          <div class="delivery-options">
+            <section class="card delivery-option" aria-labelledby="local-export-title">
+              <h3 id="local-export-title">Local export</h3>
+              <p id="local-export-copy">Approve to save one paused campaign as a CSV. This replaces the previous saved export.</p>
+              <div id="review-actions" class="review-actions">
+                <button class="primary" id="approve">Approve and save CSV</button>
+                <button id="decline">Decline campaign</button>
+              </div>
+              <p id="delivery-error" class="delivery-error" role="alert" hidden></p>
+              <a class="button-link" id="campaign-saved-link" href="#export" hidden>Open saved export</a>
+            </section>
+            <section class="card delivery-option" aria-labelledby="platform-upload-title">
+              <h3 id="platform-upload-title">Google Ads upload <span class="tag hold">Preview</span></h3>
+              <p>Preview how an approved campaign would be sent to Google Ads and kept paused.</p>
+              <button type="button" data-upload-preview>Preview Google Ads upload</button>
+            </section>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+  <dialog id="upload-preview" aria-labelledby="upload-preview-title" aria-describedby="upload-preview-status">
+    <h2 id="upload-preview-title">Google Ads upload preview</h2>
+    <p id="upload-preview-status">This preview runs locally. Google Ads MCP connectivity and uploads are planned.</p>
+    <ol>
+      <li>Connect a Google Ads account through MCP and select the destination account.</li>
+      <li>Review the approved campaign, ad groups, keywords, and ads.</li>
+      <li>Confirm the upload. The campaign would arrive paused.</li>
+    </ol>
+    <form method="dialog"><button class="primary" autofocus>Close preview</button></form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "artex-campaign-update",
+    "topic_id": "artex",
+    "title": "CrowdStrike’s ARTEX campaign update",
+    "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+    "published_date": "2026-12-10",
+    "available_at": "2026-12-11T00:00:00Z",
+    "text": "VAPOR PANDA’s Ongoing Global ARTEX Campaign. Focus on identity-layer defenses: Identity containment. Harden identity infrastructure."
+  },
+  {
+    "id": "artex-defensive-guidance",
+    "topic_id": "artex",
+    "title": "CrowdStrike’s response guidance for security leaders",
+    "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "published_date": "2026-12-09",
+    "available_at": "2026-12-11T00:00:00Z",
+    "text": "The Rise of ARTEX. Frontline observations from CrowdStrike Incident Response. Secure account recovery. Falcon Next-Gen Identity Security. Pre-authorized response workflows."
+  },
+  {
+    "id": "okta-root-cause",
+    "topic_id": "okta",
+    "title": "Okta’s support case incident follow-up",
+    "url": "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/",
+    "published_date": "2023-11-03",
+    "available_at": "2023-11-04T00:00:00Z",
+    "text": "Unauthorized Access to Okta's Support Case Management System. Registered security contacts. Impacted by the security incident. Revokes the Okta session tokens."
+  },
+  {
+    "id": "synthetic-parcel-scenario",
+    "scenario": "artex",
+    "topic_id": "parcel",
+    "title": "Simulated parcel scam scenario",
+    "available_at": "2026-12-10T12:00:00Z",
+    "text": "Consumers report fake delivery notices requesting personal payment details."
+  },
+  {
+    "id": "synthetic-parcel-scenario-2023",
+    "scenario": "okta",
+    "topic_id": "parcel",
+    "title": "Simulated parcel scam scenario",
+    "available_at": "2023-11-03T12:00:00Z",
+    "text": "Consumers report fake delivery notices requesting personal payment details."
+  }
+]

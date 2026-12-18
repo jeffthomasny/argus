@@ -1,0 +1,23 @@
+{
+  "source": "Google Ads examples",
+  "sample": true,
+  "sample_interest": ["okta support case exposure assessment", "okta support case incident investigation", "okta support incident session revocation", "okta support incident session containment"],
+  "topic_id": "okta",
+  "topic": "Okta support incident",
+  "as_of": "2023-11-04T00:00:00Z",
+  "currency": "USD",
+  "target_cpl": 120,
+  "conversion": "Qualified demo request",
+  "keywords": [
+    {
+      "keyword": "identity incident response",
+      "match": "Phrase",
+      "group": "Enterprise Search / Identity Response",
+      "query": "okta support incident response checklist",
+      "weekly": [
+        [195, 13, 1, 65], [210, 15, 1, 72], [180, 11, 0, 55], [220, 16, 1, 77],
+        [205, 12, 0, 61], [235, 19, 2, 97], [247, 21, 2, 111], [256, 20, 2, 103]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "artex": {
+    "name": "ARTEX",
+    "aliases": {
+      "ARTEX": "ARTEX",
+      "ARTEX campaign": "ARTEX campaign"
+    },
+    "case_id": "artex",
+    "ad_groups": {
+      "investigation": {
+        "name": "ARTEX Detection & Investigation",
+        "search_intent": "Analysts need to investigate identity alerts and determine which accounts to review.",
+        "keyword_alias": "ARTEX",
+        "source_phrase": "identity infrastructure",
+        "terms": [
+          "detection",
+          "threat detection",
+          "attack detection",
+          "identity investigation",
+          "security monitoring",
+          "identity exposure assessment"
+        ],
+        "related": {
+          "account recovery": [
+            "account recovery risk review",
+            "account recovery checklist"
+          ]
+        },
+        "headlines": [
+          "Investigate Identity Alerts",
+          "Scope Account Exposure",
+          "Review Sign-In Activity"
+        ],
+        "description": "See how Artemis groups identity alerts by account so analysts can review the evidence."
+      },
+      "response": {
+        "name": "ARTEX Response & Containment",
+        "search_intent": "Response leads need to assess affected accounts and approve containment actions.",
+        "keyword_alias": "ARTEX",
+        "source_phrase": "identity containment",
+        "terms": [
+          "incident response",
+          "identity containment",
+          "account containment",
+          "response automation",
+          "containment checklist"
+        ],
+        "related": {
+          "response workflows": [
+            "incident escalation workflow",
+            "incident response platform"
+          ]
+        },
+        "headlines": [
+          "Plan Identity Containment",
+          "Review Affected Accounts",
+          "Coordinate Incident Response"
+        ],
+        "description": "Review response options for affected accounts and choose which actions need approval."
+      }
+    },
+    "negatives": {
+      "ceiling texture": "Decorating products",
+      "plaster": "Building materials",
+      "asbestos removal": "Home repairs"
+    },
+    "buyer_evidence": {
+      "id": "crowdstrike-2026-12-10",
+      "phrase": "targeted enterprise identity systems",
+      "reason": "The report describes attacks on company sign-in systems. An Artemis demo can show how analysts investigate identity alerts and review response actions."
+    }
+  },
+  "okta": {
+    "name": "Okta support incident",
+    "aliases": {
+      "Okta support incident": "Okta's Support Case Management System",
+      "Okta support case": "Okta's Support Case Management System"
+    },
+    "case_id": "okta",
+    "as_of": "2023-11-04T00:00:00Z",
+    "ad_groups": {
+      "investigation": {
+        "name": "Okta Support Case Exposure",
+        "search_intent": "Security teams need to scope which users and cases may be involved after the vendor notice.",
+        "keyword_alias": "Okta support case",
+        "source_phrase": "impacted by the security incident",
+        "terms": [
+          "exposure assessment",
+          "incident investigation",
+          "impact analysis",
+          "security monitoring"
+        ],
+        "related": {
+          "registered security contacts": [
+            "notification review",
+            "advisory checklist"
+          ]
+        },
+        "headlines": [
+          "Assess Support Case Exposure",
+          "Investigate Account Activity",
+          "Trace Related Identity Alerts"
+        ],
+        "description": "See how Artemis connects accounts and identity alerts when teams review a vendor notice."
+      },
+      "response": {
+        "name": "Okta Session Response",
+        "search_intent": "Incident leads need to review sessions and decide when to revoke access.",
+        "keyword_alias": "Okta support incident",
+        "source_phrase": "session tokens",
+        "terms": [
+          "session revocation",
+          "session containment",
+          "token response",
+          "session review",
+          "response checklist"
+        ],
+        "related": {
+          "registered security contacts": [
+            "escalation workflow"
+          ]
+        },
+        "headlines": [
+          "Review Session Activity",
+          "Plan Session Revocation",
+          "Track Access Decisions"
+        ],
+        "description": "Review session evidence and decide when to revoke access with an analyst’s approval."
+      }
+    },
+    "case": {
+      "id": "okta",
+      "title": "Okta’s October 2023 customer support incident",
+      "evidence": [
+        {
+          "id": "okta-support-2023-11-03",
+          "published_date": "2023-11-03",
+          "available_at": "2023-11-04T00:00:00Z",
+          "provenance": "Public security advisory",
+          "url": "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/",
+          "link_label": "Okta support incident follow-up",
+          "summary": "Okta reported unauthorized access to its support case system. Its customer guidance focused on recognizing potential impact, reviewing sessions, and coordinating follow-up."
+        }
+      ]
+    },
+    "negatives": {
+      "support phone number": "Vendor support requests",
+      "okta login": "Sign-in navigation",
+      "support ticket status": "Customer support tracking"
+    },
+    "buyer_evidence": {
+      "id": "okta-support-2023-11-03",
+      "phrase": "unauthorized access to its support case system",
+      "reason": "The support incident gives security teams a reason to check account exposure. An Artemis demo can show how to investigate session activity and review what to revoke."
+    }
+  }
+}

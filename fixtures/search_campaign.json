@@ -1,0 +1,80 @@
+{
+  "location": "United States",
+  "language": "en",
+  "days": 3,
+  "negative_keywords": {
+    "cybersecurity jobs": "Employment searches",
+    "password reset help": "Personal account support"
+  },
+  "sitelinks": {
+    "Investigate Alerts": "https://artemissecurity.com/platform/investigation",
+    "Review Response Actions": "https://artemissecurity.com/platform/response",
+    "Explore Detection": "https://artemissecurity.com/platform/detection",
+    "Platform Overview": "https://artemissecurity.com/platform"
+  },
+  "callouts": ["Case Evidence", "Analyst Approvals", "Identity Alert Review", "Guided Response"],
+  "groups": {
+    "investigation": {
+      "path": "investigate",
+      "ads": [
+        {
+          "theme": "Investigate related alerts",
+          "final_url": "https://artemissecurity.com/platform/investigation",
+          "headlines": [
+            "Connect Alerts to Cases", "Follow the Evidence", "Trace Activity Across Tools",
+            "See the Investigation", "Review Related Users", "Artemis Security", "Book an Artemis Demo"
+          ],
+          "descriptions": [
+            "See alerts, affected users and the evidence behind each case in one place.",
+            "Follow an investigation across your existing security tools in an Artemis demo.",
+            "Explore how analysts can review related signals before escalating a case."
+          ]
+        },
+        {
+          "theme": "Reduce manual triage",
+          "final_url": "https://artemissecurity.com/platform/ai-soc",
+          "headlines": [
+            "Bring Context to Triage", "Explore the Artemis AI SOC", "See How Analysts Work",
+            "Review Cases in One Place", "From Alert to Decision", "Connect Your Security Tools", "Request a Platform Demo"
+          ],
+          "descriptions": [
+            "Give analysts a case with supporting evidence when they open an alert.",
+            "Explore how Artemis helps security teams decide which cases need a closer look.",
+            "Book a demo to see how your team can review alerts and hand off investigations."
+          ]
+        }
+      ]
+    },
+    "response": {
+      "path": "response",
+      "ads": [
+        {
+          "theme": "Review proposed actions",
+          "final_url": "https://artemissecurity.com/platform/response",
+          "headlines": [
+            "See Actions for Each Case", "Check Impact Before Acting", "Set Approval Rules",
+            "Link Actions to Evidence", "Keep Analysts in Control", "Explore Artemis Response", "Book a Response Demo"
+          ],
+          "descriptions": [
+            "See proposed actions alongside the case evidence that prompted them.",
+            "Let analysts review how an action affects users and systems before it runs.",
+            "Book an Artemis demo to see how case evidence informs response decisions."
+          ]
+        },
+        {
+          "theme": "Coordinate response workflows",
+          "final_url": "https://artemissecurity.com/platform/ai-soar",
+          "headlines": [
+            "Automate Response Steps", "Bring Your Tools Together", "See Approval Workflows",
+            "From Case to Action", "Explore Artemis AI SOAR", "Choose What to Automate", "Request an Artemis Demo"
+          ],
+          "descriptions": [
+            "See how security teams coordinate response across the tools they already use.",
+            "Choose where analysts review proposed actions in your response workflow.",
+            "Explore response automation with your team. Book a demo of Artemis."
+          ]
+        }
+      ]
+    }
+  }
+}

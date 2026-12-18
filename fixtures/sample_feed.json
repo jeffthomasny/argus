@@ -1,0 +1,234 @@
+{
+  "topic_id": "artex",
+  "as_of": "2026-12-11T00:00:00Z",
+  "sample": true,
+  "confirmed_by": "crowdstrike-2026-12-10",
+  "complete_days": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "reports": [
+    {
+      "id": "news-01",
+      "origin_id": "original-01",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/1",
+      "headline": "Simulated ARTEX report 1",
+      "published_at": "2026-12-03T02:00:00Z",
+      "available_at": "2026-12-03T02:10:00Z"
+    },
+    {
+      "id": "news-02",
+      "origin_id": "original-02",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/2",
+      "headline": "Simulated ARTEX report 2",
+      "published_at": "2026-12-03T04:00:00Z",
+      "available_at": "2026-12-03T04:10:00Z"
+    },
+    {
+      "id": "news-03",
+      "origin_id": "original-03",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/3",
+      "headline": "Simulated ARTEX report 3",
+      "published_at": "2026-12-04T02:00:00Z",
+      "available_at": "2026-12-04T02:10:00Z"
+    },
+    {
+      "id": "news-04",
+      "origin_id": "original-04",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/4",
+      "headline": "Simulated ARTEX report 4",
+      "published_at": "2026-12-04T04:00:00Z",
+      "available_at": "2026-12-04T04:10:00Z"
+    },
+    {
+      "id": "news-05",
+      "origin_id": "original-05",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/5",
+      "headline": "Simulated ARTEX report 5",
+      "published_at": "2026-12-05T02:00:00Z",
+      "available_at": "2026-12-05T02:10:00Z"
+    },
+    {
+      "id": "news-06",
+      "origin_id": "original-06",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/6",
+      "headline": "Simulated ARTEX report 6",
+      "published_at": "2026-12-06T02:00:00Z",
+      "available_at": "2026-12-06T02:10:00Z"
+    },
+    {
+      "id": "news-07",
+      "origin_id": "original-07",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/7",
+      "headline": "Simulated ARTEX report 7",
+      "published_at": "2026-12-06T04:00:00Z",
+      "available_at": "2026-12-06T04:10:00Z"
+    },
+    {
+      "id": "news-08",
+      "origin_id": "original-08",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/8",
+      "headline": "Simulated ARTEX report 8",
+      "published_at": "2026-12-07T02:00:00Z",
+      "available_at": "2026-12-07T02:10:00Z"
+    },
+    {
+      "id": "news-09",
+      "origin_id": "original-09",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/9",
+      "headline": "Simulated ARTEX report 9",
+      "published_at": "2026-12-07T04:00:00Z",
+      "available_at": "2026-12-07T04:10:00Z"
+    },
+    {
+      "id": "news-10",
+      "origin_id": "original-10",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/10",
+      "headline": "Simulated ARTEX report 10",
+      "published_at": "2026-12-07T06:00:00Z",
+      "available_at": "2026-12-07T06:10:00Z"
+    },
+    {
+      "id": "news-11",
+      "origin_id": "original-11",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/11",
+      "headline": "Simulated ARTEX report 11",
+      "published_at": "2026-12-08T02:00:00Z",
+      "available_at": "2026-12-08T02:10:00Z"
+    },
+    {
+      "id": "news-12",
+      "origin_id": "original-12",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/12",
+      "headline": "Simulated ARTEX report 12",
+      "published_at": "2026-12-08T04:00:00Z",
+      "available_at": "2026-12-08T04:10:00Z"
+    },
+    {
+      "id": "news-13",
+      "origin_id": "original-13",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/13",
+      "headline": "Simulated ARTEX report 13",
+      "published_at": "2026-12-09T02:00:00Z",
+      "available_at": "2026-12-09T02:10:00Z"
+    },
+    {
+      "id": "news-14",
+      "origin_id": "original-14",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/14",
+      "headline": "Simulated ARTEX report 14",
+      "published_at": "2026-12-09T04:00:00Z",
+      "available_at": "2026-12-09T04:10:00Z"
+    },
+    {
+      "id": "news-15",
+      "origin_id": "original-15",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/15",
+      "headline": "Simulated ARTEX report 15",
+      "published_at": "2026-12-10T02:00:00Z",
+      "available_at": "2026-12-10T02:10:00Z"
+    },
+    {
+      "id": "news-16",
+      "origin_id": "original-16",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/16",
+      "headline": "Simulated ARTEX report 16",
+      "published_at": "2026-12-10T04:00:00Z",
+      "available_at": "2026-12-10T04:10:00Z"
+    },
+    {
+      "id": "news-17",
+      "origin_id": "original-17",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/17",
+      "headline": "Simulated ARTEX report 17",
+      "published_at": "2026-12-10T06:00:00Z",
+      "available_at": "2026-12-10T06:10:00Z"
+    },
+    {
+      "id": "news-18",
+      "origin_id": "original-18",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/18",
+      "headline": "Simulated ARTEX report 18",
+      "published_at": "2026-12-10T08:00:00Z",
+      "available_at": "2026-12-10T08:10:00Z"
+    },
+    {
+      "id": "news-19",
+      "origin_id": "original-19",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/19",
+      "headline": "Simulated ARTEX report 19",
+      "published_at": "2026-12-10T10:00:00Z",
+      "available_at": "2026-12-10T10:10:00Z"
+    },
+    {
+      "id": "news-20",
+      "origin_id": "original-20",
+      "publisher": "sample-b",
+      "url": "https://sample-b.example/story/20",
+      "headline": "Simulated ARTEX report 20",
+      "published_at": "2026-12-10T12:00:00Z",
+      "available_at": "2026-12-10T12:10:00Z"
+    },
+    {
+      "id": "news-21",
+      "origin_id": "original-21",
+      "publisher": "sample-c",
+      "url": "https://sample-c.example/story/21",
+      "headline": "Simulated ARTEX report 21",
+      "published_at": "2026-12-10T14:00:00Z",
+      "available_at": "2026-12-10T14:10:00Z"
+    },
+    {
+      "id": "news-22",
+      "origin_id": "original-22",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/story/22",
+      "headline": "Simulated ARTEX report 22",
+      "published_at": "2026-12-10T16:00:00Z",
+      "available_at": "2026-12-10T16:10:00Z"
+    },
+    {
+      "id": "copy",
+      "origin_id": "original-22",
+      "publisher": "sample-d",
+      "url": "https://sample-d.example/copied-story",
+      "headline": "Simulated ARTEX wire copy",
+      "published_at": "2026-12-10T18:00:00Z",
+      "available_at": "2026-12-10T18:05:00Z"
+    },
+    {
+      "id": "late",
+      "origin_id": "late-1",
+      "publisher": "sample-a",
+      "url": "https://sample-a.example/late",
+      "headline": "Simulated late ARTEX report",
+      "published_at": "2026-12-10T23:55:00Z",
+      "available_at": "2026-12-11T00:01:00Z"
+    }
+  ]
+}
