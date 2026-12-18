@@ -1,6 +1,6 @@
 # Argus
 
-Argus helps growth teams decide which cybersecurity stories warrant a Google Search campaign. The [Artemis brief](fixtures/demo.json) calls for qualified demo requests from enterprise security teams. In the demo, ARTEX and a parcel scam each get eight simulated reports. Only ARTEX qualifies.
+**Which cybersecurity stories deserve a paid search campaign?** Argus helps a growth team decide when to build, when to wait and when to pass. The reviewer sees the source report, the buyer, existing keyword coverage and proposed ads before approving one paused Google Search campaign.
 
 [Read the nine-slide presentation](docs/Argus.pdf) · [See the evidence](docs/evidence.png) · [Inspect the campaign](docs/campaign.png) · [View the approval receipt](docs/approved.png)
 
@@ -8,11 +8,9 @@ Argus helps growth teams decide which cybersecurity stories warrant a Google Sea
 
 ## What to notice
 
-CrowdStrike reported that attackers using ARTEX targeted enterprise identity systems. That gives security teams a reason to investigate suspicious sign-ins. Argus puts ARTEX in **Build**. A rule sends the parcel scam to **Skip** because it targets individual shoppers. Remove the CrowdStrike report and ARTEX moves to **Watch**.
+The two stories receive equal attention in the example. ARTEX affects the company sign-in systems an enterprise security team investigates. The parcel scam concerns individual shoppers. The difference in buyer fit puts ARTEX in **Build** and the scam in **Skip**. Remove the ARTEX report and it moves to **Watch**.
 
-The offline demo uses saved reports, simulated news counts, a saved buyer assessment and sample account data. The returns come from comparable sample keywords. The proposed campaign has no results.
-
-Before approving a campaign, you can review the source, buyer, existing keyword coverage and proposed ads. Approval saves one paused campaign as a CSV. Argus can’t publish ads or spend your ad budget.
+The default demo runs locally with saved reports, simulated news counts, a saved buyer assessment and sample account results. The returns shown are for comparable sample keywords. The proposed campaign has no results. Argus cannot publish ads or spend money.
 
 ## Run the dashboard
 
@@ -24,11 +22,11 @@ python3 -B dashboard.py
 
 Open [Argus on this computer](http://127.0.0.1:8765). On Windows, use `py -3` in place of `python3`. If another app uses that port, add `--port 8767` and open the address printed in the terminal.
 
-1. Leave **ARTEX** and **Use simulated results** selected. Click **Run demo**. Compare the buyer for the story in **Build** with the audience for the story in **Skip**.
-2. Click **Preview ARTEX without its source report**. The news count stays at eight. The missing evidence blocks a campaign. Click **Restore ARTEX review**.
-3. Check the source, intended buyer, dates and comparable keyword results. Click **Review campaign**. Expand the budget, keyword selections, ad copy and exclusions.
-4. Select **Approve and save CSV** or **Decline campaign**. Approval saves exactly one paused campaign. After a refresh, open **Saved export** to retrieve the same file and receipt. Declining leaves any prior approval intact.
-5. Return to **Opportunities**, select **Okta support incident** and click **Run demo**. Open **Review evidence and audience**, then **Review campaign**. Compare the ad groups, keywords, copy and budget with ARTEX.
+1. **Find the opportunity.** Leave **ARTEX** and **Use simulated results** selected. Click **Run demo**. Compare Build and Skip. The chart counts sample stories separately from the public evidence.
+2. **Challenge the decision.** Click **Preview ARTEX without its source report**. The news count stays at eight. The missing evidence blocks a campaign. Click **Restore ARTEX review**.
+3. **Inspect the evidence.** Check the source, intended buyer, reporting dates and comparable keyword results. Click **Review campaign**. Expand the budget, keyword selections, ad copy and exclusions.
+4. **Make the decision.** Select **Approve and save CSV** or **Decline campaign**. Approval saves exactly one paused campaign. Refresh **Saved export** to retrieve the same file and receipt. Decline leaves any previous approved file intact.
+5. **Try a different incident.** Go back to **Opportunities**, select **Okta support incident** and run again. Notice how the groups, keywords, messages and budget change.
 
 | Default selection | ARTEX | Okta support incident |
 |---|---:|---:|
@@ -40,7 +38,7 @@ Open [Argus on this computer](http://127.0.0.1:8765). On Windows, use `py -3` in
 | Daily budget in the three-day example | $33.33 | $40.00 |
 | Approved campaigns per file | 1 paused | 1 paused |
 
-The [ARTEX example](docs/campaign.png) separates investigation from containment. If you clear every keyword in one ad group, Argus leaves that group and its ads out of the export. Keep at least one keyword selected across the campaign. The CSV also includes rows for location, keywords, ads, exclusions, sitelinks and callouts.
+The [ARTEX example](docs/campaign.png) separates investigation from containment. Clearing all selected keywords removes that group and its ads from the export. A file contains several rows because it also describes the location, keywords, ads, exclusions, sitelinks and callouts.
 
 ## What runs and what remains open
 
@@ -54,7 +52,7 @@ The [ARTEX example](docs/campaign.png) separates investigation from containment.
 
 The [presentation](docs/Argus.pdf) records the walkthrough as presented. Since then, the local app has gained persistent approval records and stricter evidence checks. Slide 9's hosted architecture remains a proposal.
 
-For a current incident, an authorized operator can [supply a reviewed incident](docs/signals.md#separately-reviewed-current-incident) and [configure the account checks](docs/account.md). This requires a separate startup command and a temporary local password. Codex and BigQuery requests can incur charges. Tests used simulated provider responses. The historical examples never use real account credentials to read performance. Continuous monitoring, hosted access and direct ad upload remain outside this build.
+**For a current incident**, an authorized operator can [supply a reviewed incident](docs/signals.md#separately-reviewed-current-incident) and [configure the account checks](docs/account.md). This path requires a separate startup command and a temporary local password. We tested the handoffs with simulated provider responses. The reviewed examples never use real account credentials to read performance. Continuous monitoring, hosted access and direct ad upload remain outside this build.
 
 ## Where to look
 
